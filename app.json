@@ -1,0 +1,14 @@
+{
+  "plugins": [
+    "expo-video",
+    "@react-native-community/datetimepicker"
+  ],
+  "android": {
+    "package": "com.anonymous.admobileapp"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "e1567f9f-2c7f-409c-ac0b-4854884ab429"
+    }
+  }
+}
