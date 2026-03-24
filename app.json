@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Ad Mobile app",
+    "slug": "mobile-app",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-video",
+      "@react-native-community/datetimepicker",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.anonymous.admobileapp",
+      "usesCleartextTraffic": true,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyA7zRq6dfxDa7k-25_Dh1cJqDGxVlttAv0"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "ios": {
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "extra": {
+      "backendUrl": "http://ec2-15-206-186-192.ap-south-1.compute.amazonaws.com:3000",
+      "googleMapsApiKey": "AIzaSyA7zRq6dfxDa7k-25_Dh1cJqDGxVlttAv0",
+      "eas": {
+        "projectId": "09600d29-c8bc-488e-8f7a-e4f7496e05dc"
+      }
+    }
+  }
+}

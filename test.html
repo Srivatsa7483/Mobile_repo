@@ -1,0 +1,69 @@
+<!-- import React from "react";
+import { NavigationContainer } from "@react-navigation/native";
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
+import { Ionicons } from "@expo/vector-icons";
+import { ThemeProvider } from "./ThemeContext";
+
+// Auth
+import RegisterScreen from "./Register";
+import LoginScreen from "./LoginScreen";
+
+// Main
+import HomeScreen from "./HomeScreen";
+import ProfileScreen from "./ProfileScreen";
+import CreateAdScreen from "./CreateAdScreen";
+
+// Ad Flow
+import VideoAdContentScreen from "./VideoAdContentScreen";
+import ImageAdContentScreen from "./ImageAdContentScreen";
+import BannerAdContentScreen from "./BannerAdContentScreen";
+import AdUserDetailsScreen from "./AdUserDetailsScreen";
+import AdReviewScreen from "./AdReviewScreen";
+
+// Publish Flow
+import PublishAdSelectScreen from "./Publishadselectscreen";
+import PublishAdScreen from "./PublishAdScreen"; // ✅ NEW
+
+const Stack = createNativeStackNavigator();
+const Tab = createBottomTabNavigator();
+
+export default function App() {
+  return (
+    <ThemeProvider>
+      <NavigationContainer>
+        <Stack.Navigator
+  id="root-stack-navigator"
+  initialRouteName="PublishAd" // <--- Change this from "Register" to "PublishAd"
+  screenOptions={{ headerShown: false }}
+>
+          <Stack.Screen name="Register" component={RegisterScreen} />
+          <Stack.Screen name="Login" component={LoginScreen} />
+          <Stack.Screen name="MainApp" component={HomeScreen} />
+          <Stack.Screen name="Profile" component={ProfileScreen} />
+          <Stack.Screen name="CreateAd" component={CreateAdScreen} />
+          <Stack.Screen name="VideoAd" component={VideoAdContentScreen} />
+          <Stack.Screen name="ImageAd" component={ImageAdContentScreen} />
+          <Stack.Screen name="BannerAd" component={BannerAdContentScreen} />
+          <Stack.Screen name="AdUserDetails" component={AdUserDetailsScreen} />
+          <Stack.Screen name="AdReview" component={AdReviewScreen} />
+          <Stack.Screen name="Publish" component={PublishAdSelectScreen} />
+          <Stack.Screen name="PublishAd" component={PublishAdScreen} />
+        </Stack.Navigator>
+      </NavigationContainer>
+    </ThemeProvider>
+  );
+} -->
+
+
+export type RootStackParamList = {
+  Register: undefined;
+  Login: undefined;
+  MainApp: undefined;
+  CreateAd: undefined;
+  CreatedAds: undefined;   
+  PublishedAds: undefined; 
+  MapSelection: undefined; 
+  AdPublish: undefined;    
+  Profile: undefined;
+};
